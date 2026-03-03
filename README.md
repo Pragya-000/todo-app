@@ -1,3 +1,27 @@
+# Todo App
+
+🔗 Live Demo: https://todo-app-beta-blush.vercel.app
+
+## 📌 About The Project
+A simple React Todo App that allows users to manage daily tasks efficiently.
+
+## ✨ Features
+- Add and delete tasks
+- Mark tasks as completed
+- Dark / Light mode toggle
+- Local Storage support (tasks stay after refresh)
+- Responsive design
+
+## 🛠 Tech Stack
+- React
+- Vite
+- CSS
+- Git & GitHub
+- Vercel (Deployment)
+
+## 🚀 Deployment
+This project is deployed on Vercel.
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
