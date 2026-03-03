@@ -1,0 +1,9 @@
+.card{
+    border:1px solid black;
+    width:200px;
+    margin:10px;
+    box-shadow:1px 1px 3px 1px #ddddddb8;
+}
+.text{
+    padding: 10px;
+}
